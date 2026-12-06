@@ -28,17 +28,19 @@ const STEPS = [
 
 export function HowItWorks() {
   return (
-    <section className="space-y-8">
-      <div className="text-center space-y-2">
-        <h2 className="text-2xl font-medium text-[#111111]">How it works</h2>
-        <p className="text-base font-normal text-[#6B6B6B]">
+    <section className="space-y-6 sm:space-y-8">
+      <div className="space-y-2 text-center">
+        <h2 className="text-xl font-medium text-[#111111] sm:text-2xl">
+          How it works
+        </h2>
+        <p className="text-sm font-normal text-[#6B6B6B] sm:text-base">
           Three simple steps to keep any video offline
         </p>
       </div>
 
-      <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
+      <div className="grid grid-cols-1 gap-4 sm:gap-6 md:grid-cols-3">
         {STEPS.map(({ title, description, Icon }) => (
-          <Surface key={title} tone="white" className="p-8 space-y-4">
+          <Surface key={title} tone="white" className="space-y-4 p-6 sm:p-8">
             <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#F3F3F1] text-[#111111]">
               <Icon size={20} stroke={1.5} />
             </span>

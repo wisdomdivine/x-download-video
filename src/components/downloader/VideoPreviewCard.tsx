@@ -19,10 +19,10 @@ export function VideoPreviewCard({
 }: VideoPreviewCardProps) {
   return (
     <MotionReveal>
-      <Surface tone="white" className="p-6 sm:p-8 space-y-8">
-        <div className="flex flex-col gap-6 sm:flex-row sm:items-start">
+      <Surface tone="white" className="p-5 sm:p-8 space-y-6 sm:space-y-8">
+        <div className="flex flex-col gap-5 sm:flex-row sm:items-start sm:gap-6">
           {video.thumbnail ? (
-            <div className="aspect-video w-full shrink-0 overflow-hidden rounded-xl bg-[#F3F3F1] sm:w-64">
+            <div className="aspect-video w-full shrink-0 overflow-hidden rounded-xl bg-[#F3F3F1] sm:w-56 md:w-64">
               <img
                 src={video.thumbnail}
                 alt={video.title}
@@ -30,24 +30,24 @@ export function VideoPreviewCard({
               />
             </div>
           ) : (
-            <div className="flex aspect-video w-full shrink-0 items-center justify-center rounded-xl bg-[#F3F3F1] text-[#6B6B6B] sm:w-64">
+            <div className="flex aspect-video w-full shrink-0 items-center justify-center rounded-xl bg-[#F3F3F1] text-[#6B6B6B] sm:w-56 md:w-64">
               <PlatformIcon platform={video.platform} size={32} stroke={1.3} />
             </div>
           )}
 
-          <div className="flex flex-1 flex-col justify-between space-y-4">
+          <div className="flex min-w-0 flex-1 flex-col justify-between space-y-4">
             <div className="space-y-3">
               <div className="flex items-center gap-2 text-sm font-normal text-[#6B6B6B]">
                 <PlatformIcon platform={video.platform} size={16} stroke={1.5} />
                 <span>{getPlatformName(video.platform)}</span>
               </div>
 
-              <h2 className="text-xl font-normal leading-snug text-[#111111]">
+              <h2 className="break-words text-lg font-normal leading-snug text-[#111111] sm:text-xl">
                 {video.title}
               </h2>
             </div>
 
-            <div className="flex flex-wrap items-center gap-6 text-sm font-normal text-[#6B6B6B]">
+            <div className="flex flex-wrap items-center gap-4 text-sm font-normal text-[#6B6B6B] sm:gap-6">
               {video.author ? (
                 <span className="flex items-center gap-2">
                   <IconUser size={16} stroke={1.5} />

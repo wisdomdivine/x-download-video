@@ -83,7 +83,7 @@ export function UrlInputBar({
           variant="primary"
           size="lg"
           disabled={isLoading || !url.trim()}
-          className="sm:shrink-0"
+          className="w-full sm:w-auto sm:shrink-0"
         >
           {isLoading ? (
             <>

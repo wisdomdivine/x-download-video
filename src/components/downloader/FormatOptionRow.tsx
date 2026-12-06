@@ -14,20 +14,20 @@ export function FormatOptionRow({
   onDownload,
 }: FormatOptionRowProps) {
   return (
-    <div className="flex items-center justify-between gap-4 rounded-xl bg-[#FAFAFA] px-5 py-4 transition-colors duration-200 hover:bg-[#F3F3F1]">
-      <div className="flex items-center gap-4">
-        <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#FFFFFF] text-[#555555]">
+    <div className="flex flex-col gap-3 rounded-xl bg-[#FAFAFA] px-4 py-3.5 transition-colors duration-200 hover:bg-[#F3F3F1] sm:flex-row sm:items-center sm:justify-between sm:gap-4 sm:px-5 sm:py-4">
+      <div className="flex min-w-0 items-center gap-3.5 sm:gap-4">
+        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#FFFFFF] text-[#555555]">
           {format.hasVideo ? (
             <IconVideo size={18} stroke={1.5} />
           ) : (
             <IconMusic size={18} stroke={1.5} />
           )}
         </span>
-        <div className="space-y-0.5">
-          <p className="text-base font-normal text-[#111111]">
+        <div className="min-w-0 space-y-0.5">
+          <p className="truncate text-base font-normal text-[#111111]">
             {format.label}
           </p>
-          <p className="text-sm font-normal text-[#6B6B6B]">
+          <p className="truncate text-sm font-normal text-[#6B6B6B]">
             {format.detail}
             {format.size ? `  ${format.size}` : ''}
           </p>
@@ -40,6 +40,7 @@ export function FormatOptionRow({
         size="sm"
         disabled={isDownloading}
         onClick={() => onDownload(format)}
+        className="w-full sm:w-auto sm:shrink-0"
       >
         <IconDownload size={16} stroke={1.5} />
         <span>Download</span>

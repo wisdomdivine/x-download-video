@@ -137,13 +137,13 @@ export function App() {
     <div className="flex min-h-screen flex-col bg-[#FAFAFA] text-[#111111]">
       <Header />
 
-      <main className="mx-auto flex w-full max-w-4xl flex-1 flex-col gap-20 px-6 py-12 sm:py-20">
-        <section id="supported" className="space-y-10">
-          <MotionReveal className="space-y-5 text-center">
-            <h1 className="text-4xl font-medium tracking-tight text-[#111111] sm:text-5xl">
+      <main className="mx-auto flex w-full max-w-4xl flex-1 flex-col gap-14 px-4 py-8 sm:gap-20 sm:px-6 sm:py-16 md:py-20">
+        <section id="supported" className="space-y-7 sm:space-y-10">
+          <MotionReveal className="space-y-4 text-center sm:space-y-5">
+            <h1 className="text-3xl font-medium tracking-tight text-[#111111] sm:text-4xl md:text-5xl">
               Save videos from anywhere
             </h1>
-            <p className="mx-auto max-w-xl text-base font-normal leading-relaxed text-[#6B6B6B] sm:text-lg">
+            <p className="mx-auto max-w-xl text-sm font-normal leading-relaxed text-[#6B6B6B] sm:text-base md:text-lg">
               Paste a link from Twitter, Instagram, Reddit, YouTube, or TikTok
               to download it in seconds.
             </p>
