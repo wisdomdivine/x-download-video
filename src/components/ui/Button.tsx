@@ -36,7 +36,7 @@ export function Button({
       whileTap={disabled ? undefined : { scale: 0.98 }}
       transition={{ duration: 0.14, ease: 'easeOut' }}
       disabled={disabled}
-      className={`inline-flex items-center justify-center gap-2 rounded-xl font-light tracking-wide transition-colors duration-200 focus:outline-none cursor-pointer disabled:opacity-45 disabled:cursor-not-allowed ${VARIANT_CLASSES[variant]} ${SIZE_CLASSES[size]} ${className}`}
+      className={`inline-flex items-center justify-center gap-2 rounded-xl font-normal tracking-wide transition-colors duration-200 focus:outline-none cursor-pointer disabled:opacity-45 disabled:cursor-not-allowed ${VARIANT_CLASSES[variant]} ${SIZE_CLASSES[size]} ${className}`}
       {...props}
     >
       {children}

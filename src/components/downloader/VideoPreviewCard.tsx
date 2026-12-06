@@ -37,7 +37,7 @@ export function VideoPreviewCard({
 
           <div className="flex flex-1 flex-col justify-between space-y-4">
             <div className="space-y-3">
-              <div className="flex items-center gap-2 text-sm font-light text-[#6B6B6B]">
+              <div className="flex items-center gap-2 text-sm font-normal text-[#6B6B6B]">
                 <PlatformIcon platform={video.platform} size={16} stroke={1.5} />
                 <span>{getPlatformName(video.platform)}</span>
               </div>
@@ -47,7 +47,7 @@ export function VideoPreviewCard({
               </h2>
             </div>
 
-            <div className="flex flex-wrap items-center gap-6 text-sm font-light text-[#6B6B6B]">
+            <div className="flex flex-wrap items-center gap-6 text-sm font-normal text-[#6B6B6B]">
               {video.author ? (
                 <span className="flex items-center gap-2">
                   <IconUser size={16} stroke={1.5} />
@@ -66,7 +66,7 @@ export function VideoPreviewCard({
         </div>
 
         <div className="space-y-3">
-          <p className="text-sm font-light text-[#6B6B6B]">
+          <p className="text-sm font-normal text-[#6B6B6B]">
             Choose a format to save
           </p>
           <div className="space-y-2.5">

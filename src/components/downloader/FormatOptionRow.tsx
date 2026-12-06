@@ -27,7 +27,7 @@ export function FormatOptionRow({
           <p className="text-base font-normal text-[#111111]">
             {format.label}
           </p>
-          <p className="text-sm font-light text-[#6B6B6B]">
+          <p className="text-sm font-normal text-[#6B6B6B]">
             {format.detail}
             {format.size ? `  ${format.size}` : ''}
           </p>

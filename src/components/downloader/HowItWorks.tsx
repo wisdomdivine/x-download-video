@@ -30,8 +30,8 @@ export function HowItWorks() {
   return (
     <section className="space-y-8">
       <div className="text-center space-y-2">
-        <h2 className="text-2xl font-light text-[#111111]">How it works</h2>
-        <p className="text-base font-light text-[#6B6B6B]">
+        <h2 className="text-2xl font-medium text-[#111111]">How it works</h2>
+        <p className="text-base font-normal text-[#6B6B6B]">
           Three simple steps to keep any video offline
         </p>
       </div>
@@ -43,7 +43,7 @@ export function HowItWorks() {
               <Icon size={20} stroke={1.5} />
             </span>
             <h3 className="text-lg font-normal text-[#111111]">{title}</h3>
-            <p className="text-sm font-light leading-relaxed text-[#6B6B6B]">
+            <p className="text-sm font-normal leading-relaxed text-[#6B6B6B]">
               {description}
             </p>
           </Surface>

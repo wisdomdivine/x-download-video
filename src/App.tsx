@@ -140,10 +140,10 @@ export function App() {
       <main className="mx-auto flex w-full max-w-4xl flex-1 flex-col gap-20 px-6 py-12 sm:py-20">
         <section id="supported" className="space-y-10">
           <MotionReveal className="space-y-5 text-center">
-            <h1 className="text-4xl font-light tracking-tight text-[#111111] sm:text-5xl">
+            <h1 className="text-4xl font-medium tracking-tight text-[#111111] sm:text-5xl">
               Save videos from anywhere
             </h1>
-            <p className="mx-auto max-w-xl text-base font-light leading-relaxed text-[#6B6B6B] sm:text-lg">
+            <p className="mx-auto max-w-xl text-base font-normal leading-relaxed text-[#6B6B6B] sm:text-lg">
               Paste a link from Twitter, Instagram, Reddit, YouTube, or TikTok
               to download it in seconds.
             </p>

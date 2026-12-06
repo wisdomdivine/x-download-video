@@ -13,7 +13,7 @@ export function FeedbackBanner({ tone, message }: FeedbackBannerProps) {
     <MotionReveal>
       <div
         role={isError ? 'alert' : 'status'}
-        className={`flex items-center gap-3 rounded-xl px-5 py-4 text-sm font-light ${
+        className={`flex items-center gap-3 rounded-xl px-5 py-4 text-sm font-normal ${
           isError
             ? 'bg-[#FDECEC] text-[#9E2A2B]'
             : 'bg-[#F3F3F1] text-[#111111]'

@@ -23,7 +23,7 @@ export function TextInput({
         </span>
       ) : null}
       <input
-        className={`w-full bg-transparent text-base font-light text-[#111111] placeholder:text-[#9A9A9A] focus:outline-none ${className}`}
+        className={`w-full bg-transparent text-base font-normal text-[#111111] placeholder:text-[#9A9A9A] focus:outline-none ${className}`}
         {...props}
       />
       {trailingSlot ? (
