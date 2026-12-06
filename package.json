@@ -9,6 +9,7 @@
     "preview": "vite preview",
     "server": "node server/index.mjs",
     "deploy": "npm run build && wrangler deploy",
+    "deploy:pages": "npm run build && wrangler pages deploy dist --project-name x-download-video --branch main",
     "cf-typegen": "wrangler types"
   },
   "dependencies": {
