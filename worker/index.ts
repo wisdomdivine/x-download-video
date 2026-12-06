@@ -1,5 +1,6 @@
 export interface Env {
   ASSETS: Fetcher
+  APP_ENV?: string
   EXTRACTOR_API_URL?: string
 }
 
@@ -180,7 +181,11 @@ export default {
     const reqUrl = new URL(request.url)
 
     if (request.method === 'GET' && reqUrl.pathname === '/api/health') {
-      return jsonResponse({ ok: true })
+      return jsonResponse({
+        ok: true,
+        env: env.APP_ENV || 'production',
+        extractorConfigured: Boolean(env.EXTRACTOR_API_URL),
+      })
     }
 
     if (request.method === 'GET' && reqUrl.pathname === '/api/info') {
