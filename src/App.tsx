@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { AnimatePresence } from 'framer-motion'
 import { Footer } from './components/downloader/Footer'
 import { FeedbackBanner } from './components/downloader/FeedbackBanner'
@@ -28,6 +28,28 @@ export function App() {
   )
   const [errorMessage, setErrorMessage] = useState<string | null>(null)
   const [noticeMessage, setNoticeMessage] = useState<string | null>(null)
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search)
+    const platformParam = params.get('platform') as PlatformId | null
+    const urlParam = params.get('url')
+
+    if (urlParam) {
+      setUrl(urlParam)
+      const detected = detectPlatform(urlParam)
+      if (detected) {
+        setSelectedPlatform(detected)
+      }
+      return
+    }
+
+    if (
+      platformParam &&
+      PLATFORMS.some((platform) => platform.id === platformParam)
+    ) {
+      setSelectedPlatform(platformParam)
+    }
+  }, [])
 
   const detectedPlatform = useMemo(
     () => detectPlatform(url) ?? selectedPlatform,
